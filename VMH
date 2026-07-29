@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VMH-Szer Kft.</title>
+    <link rel="stylesheet" href="VMH.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="contact-divider contact-divider-top"></div>
+        <nav class="top-actions">
+            <div class="nav-dropdown">
+                <button class="nav-toggle" aria-expanded="false" aria-haspopup="true">Menü ▾</button>
+                <div class="nav-dropdown-menu" role="menu">
+                    <a href="elerhetoseg.html" role="menuitem">Elérhetőség</a>
+                    <a href="kepek.html" role="menuitem">Képek</a>
+                    <a href="jogi.html" role="menuitem">Jogi információk</a>
+                </div>
+            </div>
+        </nav>
+        <div class="header-row">
+            <div class="header-left">
+                <img src="VMH_logo_V2.png" alt="VMH logó" class="page-logo">
+            </div>
+            <div class="header-title">
+                <h1>VMH-Szer Kft.</h1>
+            </div>
+            <div class="header-right" aria-hidden="true"></div>
+        </div>
+    </header>
+    <main class="page-content">
+        <h2 class="szlogen">Lakatosipari és fémmegmunkálási munkák egyedi igények
+szerint.</h2>
+        <h2 class="hatter">Egyedi fémszerkezetre vagy alkatrészre van szükséged? Bízd ránk a megvalósítást az
+első elképzeléstől a kivitelezésig!</h2>
+        <div><h1>MIÉRT ÉRDEMES MINKET VÁLASZTANI?</h1></div>
+        <div class="lista-wrapper">
+            <div class="lista-carousel">
+                <button class="lista-btn" id="prevSlide" aria-label="Előző">&#10094;</button>
+                <div class="lista-slide active">100% Egyedi gyártás<br>
+                    szabványméretek és korlátok nélkül dolgozunk.<br>
+                    Pontosan azt készítjük el, amire önnek szüksége van.
+                </div>
+                <div class="lista-slide">Szakszerű lakatosmunka<br>
+                    iparági szabványoknak megfelelő minőségi<br>
+                    alapanyagok, precíz hegesztés és igényes<br>
+                    felületkezelés.
+                </div>
+                <div class="lista-slide">Teljes körű lebonyolítás<br>
+                    a műszaki tervezéstől és anyagbeszerzéstől kezdve a<br>
+                    gyártáson át az utolsó simításokig mindent vállalunk.
+                </div>
+                <div class="lista-slide">Megbízható határidők<br>
+                    tudjuk, hogy az idő értékes. Amit a megállapodásban<br>
+                    vállalunk, ahhoz szigorúan tartjuk magunkat.
+                </div>
+                <button class="lista-btn" id="nextSlide" aria-label="Következő">&#10095;</button>
+            </div>
+        </div>
+    </main>
+    <script>
+    const slides = document.querySelectorAll('.lista-slide');
+    const prevButton = document.getElementById('prevSlide');
+    const nextButton = document.getElementById('nextSlide');
+    let currentSlide = 0;
+
+    function showSlide(index) {
+        slides.forEach((slide, i) => {
+            slide.classList.toggle('active', i === index);
+        });
+        currentSlide = index;
+    }
+
+    function nextSlide() {
+        showSlide((currentSlide + 1) % slides.length);
+    }
+
+    function prevSlide() {
+        showSlide((currentSlide - 1 + slides.length) % slides.length);
+    }
+
+    slides.forEach((slide) => {
+        slide.addEventListener('click', nextSlide);
+    });
+
+    prevButton.addEventListener('click', prevSlide);
+    nextButton.addEventListener('click', nextSlide);
+
+    const navDropdown = document.querySelector('.nav-dropdown');
+    const navToggle = document.querySelector('.nav-toggle');
+
+    navToggle.addEventListener('click', () => {
+        const isOpen = navDropdown.classList.toggle('open');
+        navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    document.addEventListener('click', (event) => {
+        if (!navDropdown.contains(event.target)) {
+            navDropdown.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+        }
+    });
+</script>
+    <img src="VMH_logo_V2.png" alt="VMH logó" class="footer-logo">
+    <!-- Készítő: VMH-VéghÁdám-2026-07-27-AZ1 -->
+    <div id="developer-signature" aria-hidden="true">Dátum: 2026. július 27 | Készítő: Végh Ádám</div>
+</body>
+</html>

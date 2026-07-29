@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VMH-Szer Kft. – Elérhetőség</title>
+    <link rel="stylesheet" href="VMH.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="top-actions">
+            <div class="nav-dropdown">
+                <button class="nav-toggle" aria-expanded="false" aria-haspopup="true">Menü ▾</button>
+                <div class="nav-dropdown-menu" role="menu">
+                    <a href="VMH" role="menuitem">Főoldal</a>
+                    <a href="kepek.html" role="menuitem">Képek</a>
+                    <a href="jogi.html" role="menuitem">Jogi információk</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-row">
+            <img src="VMH_logo_V2.png" alt="VMH logó" class="page-logo">
+            <h1>ELÉRHETŐSÉGEK</h1>
+        </div>
+    </header>
+    <div class="contact-page-grid">
+        <div class="contact-page-card">
+            <h2>Telephely</h2>
+            <p>Szeremle Dózsa György utca 14</p>
+        </div>
+        <div class="contact-page-card">
+            <h2>Ügyvezető</h2>
+            <p>XXX</p>
+        </div>
+        <div class="contact-page-card">
+            <h2>Bankszámla</h2>
+            <p>XXX</p>
+        </div>
+    </div>
+
+    <div class="contact-tax-row">
+        <div class="contact-page-card">
+            <h2>Telefon</h2>
+            <p>+36-20-348-2016</p>
+            <p>+36-20-335-5656</p>
+        </div>
+        <div class="contact-page-card">
+            <p><h2>Email</h2></p>
+            <p class="copy-email" data-email="vmhszer.01@gmail.com">vmhszer.01@gmail.com <span class="copy-icon">📋</span></p>
+            <p class="copy-email" data-email="vtszer.02@gmail.com">vtszer.02@gmail.com <span class="copy-icon">📋</span></p>
+            <div id="copyMessage" class="copy-message" aria-live="polite"></div>
+        </div>
+    </div>
+
+    <div class="contact-tax-row">
+        <div class="contact-page-card contact-tax-card">
+            <h2>Adószám:</h2>
+            <p>33079822-2-03</p>
+        </div>
+        <div class="contact-page-card contact-tax-card">
+            <h2>Cégjegyzék:</h2>
+            <p>03-09-140417</p>
+        </div>
+    </div>
+    <script>
+        const copyEmailEls = document.querySelectorAll('.copy-email');
+        const copyMessage = document.getElementById('copyMessage');
+
+        const navDropdown = document.querySelector('.nav-dropdown');
+        const navToggle = document.querySelector('.nav-toggle');
+
+        navToggle.addEventListener('click', () => {
+            const isOpen = navDropdown.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', isOpen);
+        });
+
+        document.addEventListener('click', (event) => {
+            if (!navDropdown.contains(event.target)) {
+                navDropdown.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+
+        copyEmailEls.forEach((el) => {
+            el.addEventListener('click', async () => {
+                const email = el.dataset.email;
+                try {
+                    await navigator.clipboard.writeText(email);
+                    copyMessage.textContent = `${email} másolva.`;
+                } catch (err) {
+                    copyMessage.textContent = 'Másolás sikertelen. Használd a kézi másolást.';
+                }
+                setTimeout(() => {
+                    copyMessage.textContent = '';
+                }, 2500);
+            });
+            el.addEventListener('keydown', (event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    el.click();
+                }
+            });
+        });
+    </script>
+    <img src="VMH_logo_V2.png" alt="VMH logó" class="footer-logo">
+</body>
+</html>

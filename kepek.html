@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VMH-Szer Kft. – Képek</title>
+    <link rel="stylesheet" href="VMH.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="top-actions">
+            <div class="nav-dropdown">
+                <button class="nav-toggle" aria-expanded="false" aria-haspopup="true">Menü ▾</button>
+                <div class="nav-dropdown-menu" role="menu">
+                    <a href="VMH" role="menuitem">Főoldal</a>
+                    <a href="elerhetoseg.html" role="menuitem">Elérhetőség</a>
+                    <a href="jogi.html" role="menuitem">Jogi információk</a>
+                </div>
+            </div>
+        </div>
+        <div class="header-row">
+            <img src="VMH_logo_V2.png" alt="VMH logó" class="page-logo">
+            <h1>GALÉRIA</h1>
+        </div>
+    </header>
+
+    <div class="gallery-page-grid">
+        <button class="gallery-card" type="button" data-src="Kuka.png" data-caption="Kuka">
+            <img src="Kuka.png" alt="Kuka">
+            <div class="gallery-label">Kuka</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="BicikliTarto.png" data-caption="Biciklik tartó">
+            <img src="BicikliTarto.png" alt="Biciklik tartó">
+            <div class="gallery-label">Biciklik tartó</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="KocsiBeallo1.png" data-caption="Kocsibeálló 1">
+            <img src="KocsiBeallo1.png" alt="Kocsibeálló 1">
+            <div class="gallery-label">Kocsibeálló</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="KocsiBeallo2.png" data-caption="Kocsibeálló 2">
+            <img src="KocsiBeallo2.png" alt="Kocsibeálló 2">
+            <div class="gallery-label">Kocsibeálló</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="KocsiBeallo3.png" data-caption="Kocsibeálló 3">
+            <img src="KocsiBeallo3.png" alt="Kocsibeálló 3">
+            <div class="gallery-label">Kocsibeálló</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Vadrács.jpg" data-caption="Vadrács">
+            <img src="Vadrács.jpg" alt="Vadrács">
+            <div class="gallery-label">Vadrács</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Kapu.jpg" data-caption="Kapu">
+            <img src="Kapu.jpg" alt="Kapu">
+            <div class="gallery-label">Kapu</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Napelemtartó.jpg" data-caption="Napelemtartó">
+            <img src="Napelemtartó.jpg" alt="Napelemtartó">
+            <div class="gallery-label">Napelemtartó</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Mezőgazdasági eszköz.jpg" data-caption="Mezőgazdasági eszköz">
+            <img src="Mezőgazdasági eszköz.jpg" alt="Mg gép">
+            <div class="gallery-label">Mg gép</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Alkatrész (3).jpg" data-caption="Alkatrész (3)">
+            <img src="Alkatrész (3).jpg" alt="Alkatrész 3">
+            <div class="gallery-label">Mg gép</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Alkatrész.jpg" data-caption="Alkatrész">
+            <img src="Alkatrész.jpg" alt="Alkatrész">
+            <div class="gallery-label">Alkatrész</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Alkatrész (5).jpg" data-caption="Alkatrész (5)">
+            <img src="Alkatrész (5).jpg" alt="Alkatrész 5">
+            <div class="gallery-label">Alkatrész</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Alkatrész (4).jpg" data-caption="Alkatrész (4)">
+            <img src="Alkatrész (4).jpg" alt="Alkatrész 4">
+            <div class="gallery-label">Alkatrész</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Alkatrész (2).jpg" data-caption="Alkatrész (2)">
+            <img src="Alkatrész (2).jpg" alt="Alkatrész 2">
+            <div class="gallery-label">Alkatrész</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Épületszerkezet.jpg" data-caption="Épületszerkezet">
+            <img src="Épületszerkezet.jpg" alt="Épületszerkezet">
+            <div class="gallery-label">Épületszerkezet</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Korlát (2).jpg" data-caption="Korlát (2)">
+            <img src="Korlát (2).jpg" alt="Korlát 2">
+            <div class="gallery-label">Korlát</div>
+        </button>
+        <button class="gallery-card" type="button" data-src="Korlát.jpg" data-caption="Korlát">
+            <img src="Korlát.jpg" alt="Korlát">
+            <div class="gallery-label">Korlát</div>
+        </button>
+    </div>
+
+    <div class="gallery-modal" id="galleryModal" aria-hidden="true">
+        <div class="gallery-modal-content">
+            <button class="gallery-modal-close" type="button" aria-label="Bezárás">×</button>
+            <button class="gallery-modal-nav gallery-modal-prev" type="button" aria-label="Előző kép">&#10094;</button>
+            <button class="gallery-modal-nav gallery-modal-next" type="button" aria-label="Következő kép">&#10095;</button>
+            <img id="modalImage" src="" alt="">
+        </div>
+    </div>
+
+    <script>
+        const navDropdown = document.querySelector('.nav-dropdown');
+        const navToggle = document.querySelector('.nav-toggle');
+
+        navToggle.addEventListener('click', () => {
+            const isOpen = navDropdown.classList.toggle('open');
+            navToggle.setAttribute('aria-expanded', isOpen);
+        });
+
+        document.addEventListener('click', (event) => {
+            if (!navDropdown.contains(event.target)) {
+                navDropdown.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+
+        const modal = document.getElementById('galleryModal');
+        const modalImage = document.getElementById('modalImage');
+        const closeModal = document.querySelector('.gallery-modal-close');
+        const prevButton = document.querySelector('.gallery-modal-prev');
+        const nextButton = document.querySelector('.gallery-modal-next');
+        const galleryCards = Array.from(document.querySelectorAll('.gallery-card'));
+        let currentIndex = 0;
+
+        function openModal(index) {
+            currentIndex = index;
+            const card = galleryCards[currentIndex];
+            modalImage.src = card.dataset.src;
+            modalImage.alt = card.dataset.caption;
+            modal.classList.add('show');
+            modal.setAttribute('aria-hidden', 'false');
+        }
+
+        function closeGallery() {
+            modal.classList.remove('show');
+            modal.setAttribute('aria-hidden', 'true');
+        }
+
+        function showNext() {
+            openModal((currentIndex + 1) % galleryCards.length);
+        }
+
+        function showPrev() {
+            openModal((currentIndex - 1 + galleryCards.length) % galleryCards.length);
+        }
+
+        galleryCards.forEach((card, index) => {
+            card.addEventListener('click', () => openModal(index));
+        });
+
+        closeModal.addEventListener('click', closeGallery);
+        nextButton.addEventListener('click', (event) => {
+            event.stopPropagation();
+            showNext();
+        });
+        prevButton.addEventListener('click', (event) => {
+            event.stopPropagation();
+            showPrev();
+        });
+
+        modal.addEventListener('click', (event) => {
+            if (event.target === modal) {
+                closeGallery();
+            }
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (!modal.classList.contains('show')) return;
+            if (event.key === 'ArrowRight') {
+                showNext();
+            } else if (event.key === 'ArrowLeft') {
+                showPrev();
+            } else if (event.key === 'Escape') {
+                closeGallery();
+            }
+        });
+    </script>
+    <img src="VMH_logo_V2.png" alt="VMH logó" class="footer-logo">
+</body>
+</html>
