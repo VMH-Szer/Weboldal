@@ -147,12 +147,15 @@ body {
         grid-template-columns: 1fr;
         width: min(92vw, 560px);
         gap: 16px;
+        justify-items: center;
     }
 
     .contact-page-card {
         padding: 16px;
         width: 100%;
+        max-width: 100%;
         box-sizing: border-box;
+        justify-self: center;
     }
 
     .contact-page-card h2 {
