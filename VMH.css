@@ -291,23 +291,6 @@ body {
         width: 100%;
         text-align: center;
     }
-
-    .contact-page-grid,
-    .contact-tax-row {
-        width: min(100vw, 560px);
-        max-width: 100%;
-        padding: 0 12px;
-    }
-
-    .contact-page-card {
-        min-width: 0;
-    }
-
-    .contact-page-card p {
-        white-space: normal;
-        overflow-wrap: anywhere;
-        word-break: break-all;
-    }
 }
 
 @media (max-width: 480px) {
@@ -597,9 +580,12 @@ img{
 .copy-email {
     cursor: pointer;
     color: #ffffff;
-    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 8px;
+    width: 100%;
+    justify-content: center;
 }
 
 .copy-email:hover,
