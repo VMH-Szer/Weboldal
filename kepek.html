@@ -24,76 +24,94 @@
         </div>
     </header>
 
+    <section class="gallery-filter">
+        <div class="gallery-filter-row">
+            <span class="filter-label">Kategóriák:</span>
+            <button type="button" class="filter-btn active" data-filter="all">Összes</button>
+            <button type="button" class="filter-btn" data-filter="korlat">Korlát</button>
+            <button type="button" class="filter-btn" data-filter="mggep">Mg gép</button>
+            <button type="button" class="filter-btn" data-filter="alkatresz">Alkatrész</button>
+        </div>
+        <div class="gallery-filter-row">
+            <button type="button" class="filter-btn" data-filter="kapu">Kapu</button>
+            <button type="button" class="filter-btn" data-filter="napelem">Napelemtartó</button>
+            <button type="button" class="filter-btn" data-filter="kuka">Kuka</button>
+            <button type="button" class="filter-btn" data-filter="bicikli">Bicikli tartó</button>
+            <button type="button" class="filter-btn" data-filter="kocsibeallo">Kocsibeálló</button>
+            <button type="button" class="filter-btn" data-filter="vadracs">Vadrács</button>
+        </div>
+    </section>
+
     <div class="gallery-page-grid">
-        <button class="gallery-card" type="button" data-src="Kuka.png" data-caption="Kuka">
+        <button class="gallery-card" type="button" data-src="Kuka.png" data-caption="Kuka" data-category="kuka">
             <img src="Kuka.png" alt="Kuka">
             <div class="gallery-label">Kuka</div>
         </button>
-        <button class="gallery-card" type="button" data-src="BicikliTarto.png" data-caption="Biciklik tartó">
+        <button class="gallery-card" type="button" data-src="BicikliTarto.png" data-caption="Biciklik tartó" data-category="bicikli">
             <img src="BicikliTarto.png" alt="Biciklik tartó">
             <div class="gallery-label">Biciklik tartó</div>
         </button>
-        <button class="gallery-card" type="button" data-src="KocsiBeallo1.png" data-caption="Kocsibeálló 1">
+        <button class="gallery-card" type="button" data-src="KocsiBeallo1.png" data-caption="Kocsibeálló 1" data-category="kocsibeallo">
             <img src="KocsiBeallo1.png" alt="Kocsibeálló 1">
             <div class="gallery-label">Kocsibeálló</div>
         </button>
-        <button class="gallery-card" type="button" data-src="KocsiBeallo2.png" data-caption="Kocsibeálló 2">
+        <button class="gallery-card" type="button" data-src="KocsiBeallo2.png" data-caption="Kocsibeálló 2" data-category="kocsibeallo">
             <img src="KocsiBeallo2.png" alt="Kocsibeálló 2">
             <div class="gallery-label">Kocsibeálló</div>
         </button>
-        <button class="gallery-card" type="button" data-src="KocsiBeallo3.png" data-caption="Kocsibeálló 3">
+        <button class="gallery-card" type="button" data-src="KocsiBeallo3.png" data-caption="Kocsibeálló 3" data-category="kocsibeallo">
             <img src="KocsiBeallo3.png" alt="Kocsibeálló 3">
             <div class="gallery-label">Kocsibeálló</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Vadrács.jpg" data-caption="Vadrács">
+        <button class="gallery-card" type="button" data-src="Vadrács.jpg" data-caption="Vadrács" data-category="vadracs">
             <img src="Vadrács.jpg" alt="Vadrács">
             <div class="gallery-label">Vadrács</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Kapu.jpg" data-caption="Kapu">
+        <button class="gallery-card" type="button" data-src="Kapu.jpg" data-caption="Kapu" data-category="kapu">
             <img src="Kapu.jpg" alt="Kapu">
             <div class="gallery-label">Kapu</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Napelemtartó.jpg" data-caption="Napelemtartó">
+        <button class="gallery-card" type="button" data-src="Napelemtartó.jpg" data-caption="Napelemtartó" data-category="napelem">
             <img src="Napelemtartó.jpg" alt="Napelemtartó">
             <div class="gallery-label">Napelemtartó</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Mezőgazdasági eszköz.jpg" data-caption="Mezőgazdasági eszköz">
+        <button class="gallery-card" type="button" data-src="Mezőgazdasági eszköz.jpg" data-caption="Mezőgazdasági eszköz" data-category="mggep">
             <img src="Mezőgazdasági eszköz.jpg" alt="Mg gép">
             <div class="gallery-label">Mg gép</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Alkatrész (3).jpg" data-caption="Alkatrész (3)">
+        <button class="gallery-card" type="button" data-src="Alkatrész (3).jpg" data-caption="Alkatrész (3)" data-category="mggep">
             <img src="Alkatrész (3).jpg" alt="Alkatrész 3">
             <div class="gallery-label">Mg gép</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Alkatrész.jpg" data-caption="Alkatrész">
+        <button class="gallery-card" type="button" data-src="Alkatrész.jpg" data-caption="Alkatrész" data-category="alkatresz">
             <img src="Alkatrész.jpg" alt="Alkatrész">
             <div class="gallery-label">Alkatrész</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Alkatrész (5).jpg" data-caption="Alkatrész (5)">
+        <button class="gallery-card" type="button" data-src="Alkatrész (5).jpg" data-caption="Alkatrész (5)" data-category="alkatresz">
             <img src="Alkatrész (5).jpg" alt="Alkatrész 5">
             <div class="gallery-label">Alkatrész</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Alkatrész (4).jpg" data-caption="Alkatrész (4)">
+        <button class="gallery-card" type="button" data-src="Alkatrész (4).jpg" data-caption="Alkatrész (4)" data-category="alkatresz">
             <img src="Alkatrész (4).jpg" alt="Alkatrész 4">
             <div class="gallery-label">Alkatrész</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Alkatrész (2).jpg" data-caption="Alkatrész (2)">
+        <button class="gallery-card" type="button" data-src="Alkatrész (2).jpg" data-caption="Alkatrész (2)" data-category="alkatresz">
             <img src="Alkatrész (2).jpg" alt="Alkatrész 2">
             <div class="gallery-label">Alkatrész</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Épületszerkezet.jpg" data-caption="Épületszerkezet">
+        <button class="gallery-card" type="button" data-src="Épületszerkezet.jpg" data-caption="Épületszerkezet" data-category="epuletszerkezet">
             <img src="Épületszerkezet.jpg" alt="Épületszerkezet">
             <div class="gallery-label">Épületszerkezet</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Korlát (2).jpg" data-caption="Korlát (2)">
+        <button class="gallery-card" type="button" data-src="Korlát (2).jpg" data-caption="Korlát (2)" data-category="korlat">
             <img src="Korlát (2).jpg" alt="Korlát 2">
             <div class="gallery-label">Korlát</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Korlát.jpg" data-caption="Korlát">
+        <button class="gallery-card" type="button" data-src="Korlát.jpg" data-caption="Korlát" data-category="korlat">
             <img src="Korlát.jpg" alt="Korlát">
             <div class="gallery-label">Korlát</div>
         </button>
-        <button class="gallery-card" type="button" data-src="Lepcso_Korlat.jpeg" data-caption="Korlát">
+        <button class="gallery-card" type="button" data-src="Lepcso_Korlat.jpeg" data-caption="Korlát" data-category="korlat">
             <img src="Lepcso_Korlat.jpeg" alt="Korlát">
             <div class="gallery-label">Korlát</div>
         </button>
@@ -157,6 +175,26 @@
         galleryCards.forEach((card, index) => {
             card.addEventListener('click', () => openModal(index));
         });
+
+        const filterButtons = document.querySelectorAll('.filter-btn');
+
+        function applyGalleryFilter(filter) {
+            filterButtons.forEach((button) => {
+                button.classList.toggle('active', button.dataset.filter === filter);
+            });
+
+            galleryCards.forEach((card) => {
+                const category = card.dataset.category;
+                const isVisible = filter === 'all' || category === filter;
+                card.style.display = isVisible ? '' : 'none';
+            });
+        }
+
+        filterButtons.forEach((button) => {
+            button.addEventListener('click', () => applyGalleryFilter(button.dataset.filter));
+        });
+
+        applyGalleryFilter('all');
 
         closeModal.addEventListener('click', closeGallery);
         nextButton.addEventListener('click', (event) => {

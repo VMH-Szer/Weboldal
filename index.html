@@ -14,7 +14,7 @@
                 <button class="nav-toggle" aria-expanded="false" aria-haspopup="true">Menü ▾</button>
                 <div class="nav-dropdown-menu" role="menu">
                     <a href="elerhetoseg.html" role="menuitem">Elérhetőség</a>
-                    <a href="kepek.html" role="menuitem">Képek</a>
+                    <a href="kepek.html" role="menuitem">Munkáink</a>
                     <a href="jogi.html" role="menuitem">Jogi információk</a>
                 </div>
             </div>
@@ -101,8 +101,38 @@ első elképzeléstől a kivitelezésig!</h2>
             navToggle.setAttribute('aria-expanded', 'false');
         }
     });
+
+    const contactCopyButtons = document.querySelectorAll('.copy-contact');
+    const contactCopyMessage = document.getElementById('contactCopyMessage');
+
+    contactCopyButtons.forEach((button) => {
+        button.addEventListener('click', async () => {
+            const text = button.dataset.copy;
+            try {
+                await navigator.clipboard.writeText(text);
+                contactCopyMessage.textContent = `${text} másolva.`;
+            } catch (err) {
+                contactCopyMessage.textContent = 'Másolás sikertelen. Másold ki kézzel.';
+            }
+            setTimeout(() => {
+                contactCopyMessage.textContent = '';
+            }, 2400);
+        });
+    });
 </script>
     <img src="VMH_logo_V2.png" alt="VMH logó" class="footer-logo">
+    <footer class="site-footer">
+        <nav class="footer-nav" aria-label="Lábléc linkek">
+            <a href="elerhetoseg.html">Kapcsolat</a>
+            <a href="kepek.html">Képek</a>
+            <a href="jogi.html">Jogi információk</a>
+        </nav>
+        <div class="bottom-copy-contact" aria-label="Kapcsolat másolása">
+            <button type="button" class="copy-contact" data-copy="+36 20 348 2016" aria-label="Telefon szám másolása">+36 20 348 2016</button>
+            <button type="button" class="copy-contact" data-copy="vmhszer.01@gmail.com" aria-label="Email cím másolása">vmhszer.01@gmail.com</button>
+            <div id="contactCopyMessage" class="copy-message" aria-live="polite"></div>
+        </div>
+    </footer>
     <!-- Készítő: VMH-VéghÁdám-2026-07-27-AZ1 -->
     <div id="developer-signature" aria-hidden="true">Dátum: 2026. július 27 | Készítő: Végh Ádám</div>
 </body>
