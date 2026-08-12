@@ -611,6 +611,58 @@ img{
     font-size: 14px;
 }
 
+@media (max-width: 768px) {
+    .contact-page-grid,
+    .contact-tax-row {
+        grid-template-columns: 1fr;
+        width: min(92vw, 560px);
+        max-width: 100%;
+        box-sizing: border-box;
+        gap: 16px;
+        justify-items: center;
+    }
+
+    .contact-page-card {
+        padding: 16px;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        justify-self: center;
+    }
+
+    .contact-page-card h2 {
+        font-size: 20px;
+    }
+
+    .contact-page-card p {
+        font-size: 16px;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        white-space: normal;
+    }
+
+    .copy-email {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-page-card {
+        padding: 14px;
+    }
+
+    .contact-page-card h2 {
+        font-size: 18px;
+    }
+
+    .contact-page-card p {
+        font-size: 15px;
+    }
+}
 
 .gallery-label {
     color: white;
