@@ -586,6 +586,8 @@ img{
     gap: 8px;
     width: 100%;
     justify-content: center;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 }
 
 .copy-email:hover,
@@ -614,12 +616,22 @@ img{
 @media (max-width: 768px) {
     .contact-page-grid,
     .contact-tax-row {
+        display: grid;
         grid-template-columns: 1fr;
         width: min(92vw, 560px);
         max-width: 100%;
         box-sizing: border-box;
         gap: 16px;
         justify-items: center;
+    }
+
+    .contact-page-grid > .contact-page-card,
+    .contact-tax-row > .contact-page-card {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        justify-self: stretch;
     }
 
     .contact-page-card {
@@ -642,11 +654,17 @@ img{
     }
 
     .copy-email {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
+        display: block;
         width: 100%;
         text-align: center;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+        white-space: normal;
+    }
+
+    .copy-email .copy-icon {
+        display: inline-block;
+        margin-left: 6px;
     }
 }
 
